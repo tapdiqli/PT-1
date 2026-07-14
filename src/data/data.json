@@ -1,0 +1,223 @@
+{
+  "site": {
+    "name": "Top Cassinos",
+    "domain": "top-cassinos.com",
+    "tagline": "As melhores ofertas de cassino online em Portugal",
+    "description": "Compare os cassinos online premium mais seguros e recomendados em Portugal. Análises detalhadas, ofertas verificadas e informação transparente.",
+    "locale": "pt-PT",
+    "country": "Portugal",
+    "email": "info@top-cassinos.com",
+    "minAge": 18
+  },
+  "casinos": [
+    {
+      "id": "c1",
+      "slug": "bwin",
+      "name": "Bwin",
+      "initials": "BW",
+      "gradient": "from-[#df9404] to-[#1d1d1b]",
+      "logo": "/brands/Bwin-2.jpg",
+      "rating": 4.9,
+      "reviews": 2841,
+      "established": 2019,
+      "license": "SRIJ (Portugal)",
+      "payoutTime": "0-24 horas",
+      "gameCount": 2400,
+      "bonus": {
+        "headline": "Aposta sem Risco até 150€",
+        "matchPercent": 100,
+        "maxAmount": "€150",
+        "freeSpins": 0,
+        "wagering": "35x",
+        "minDeposit": "€10",
+        "code": null
+      },
+      "features": ["150€ SEM RISCO", "100% LEGAL", "10€ Grátis no Registo", "Torneio de Apostas", "Apostas ao Vivo"],
+      "paymentMethods": ["MB WAY", "Multibanco", "Visa", "Mastercard", "PayPal"],
+      "pros": ["Pagamentos processados em menos de 24 horas", "Mais de 2400 jogos de fornecedores premium", "Apoio ao cliente em português 24/7"],
+      "cons": ["Bónus de boas-vindas com requisito de aposta de 35x"],
+      "summary": "O Bwin destaca-se pela rapidez dos levantamentos e por uma biblioteca de jogos verdadeiramente completa. É a nossa escolha de topo para jogadores portugueses em 2026.",
+      "ctaUrl": "https://www.bwin.pt",
+      "featured": true,
+      "editorsChoice": true
+    },
+    {
+      "id": "c2",
+      "slug": "placard",
+      "name": "Placard",
+      "initials": "PL",
+      "gradient": "from-[#10b14c] to-[#0a662c]",
+      "logo": "/brands/placard.png",
+      "rating": 4.8,
+      "reviews": 1976,
+      "established": 2020,
+      "license": "SRIJ (Portugal)",
+      "payoutTime": "1-2 dias",
+      "gameCount": 1850,
+      "bonus": {
+        "headline": "10€ em Apostas Grátis + 10 Spins",
+        "matchPercent": 100,
+        "maxAmount": "€10",
+        "freeSpins": 10,
+        "wagering": "30x",
+        "minDeposit": "€10",
+        "code": "PLACARD"
+      },
+      "features": ["10€ GRÁTIS", "100% PORTUGUÊS", "As Melhores Odds do Mercado", "Aplicação para Telemóvel", "Apostas ao Vivo"],
+      "paymentMethods": ["MB WAY", "Multibanco", "Visa", "Skrill"],
+      "pros": ["Requisito de aposta baixo (30x)", "Programa VIP com recompensas reais", "Excelente secção de casino ao vivo"],
+      "cons": ["Catálogo de slots ligeiramente menor"],
+      "summary": "O Placard combina um bónus generoso com requisitos de aposta justos. Ideal para quem valoriza um programa de fidelidade recompensador.",
+      "ctaUrl": "https://www.placard.pt/apostas",
+      "featured": true,
+      "editorsChoice": false
+    }
+  ],
+  "paymentMethods": [
+    { "id": "p1", "name": "MB WAY", "initials": "MB", "type": "Carteira móvel", "deposit": "Instantâneo", "withdrawal": "0-24h" },
+    { "id": "p2", "name": "Multibanco", "initials": "MU", "type": "Referência bancária", "deposit": "Instantâneo", "withdrawal": "1-2 dias" },
+    { "id": "p3", "name": "Visa", "initials": "VI", "type": "Cartão", "deposit": "Instantâneo", "withdrawal": "1-3 dias" },
+    { "id": "p4", "name": "Mastercard", "initials": "MC", "type": "Cartão", "deposit": "Instantâneo", "withdrawal": "1-3 dias" },
+    { "id": "p5", "name": "PayPal", "initials": "PP", "type": "Carteira digital", "deposit": "Instantâneo", "withdrawal": "0-24h" },
+    { "id": "p6", "name": "Skrill", "initials": "SK", "type": "Carteira digital", "deposit": "Instantâneo", "withdrawal": "0-24h" }
+  ],
+  "guides": [
+    {
+      "slug": "como-escolher-cassino",
+      "title": "Como escolher um cassino online seguro",
+      "excerpt": "Aprenda a verificar a licença SRIJ, a segurança dos dados e a reputação de um operador antes de se registar.",
+      "icon": "shield",
+      "readingTime": "6 min"
+    },
+    {
+      "slug": "entender-bonus",
+      "title": "Como funcionam os bónus e os requisitos de aposta",
+      "excerpt": "Explicamos os termos de wagering, o rollover e como calcular o valor real de uma oferta de boas-vindas.",
+      "icon": "gift",
+      "readingTime": "5 min"
+    },
+    {
+      "slug": "metodos-pagamento-portugal",
+      "title": "Métodos de pagamento em Portugal",
+      "excerpt": "MB WAY, Multibanco ou carteira digital? Comparamos velocidade, limites e segurança de cada opção.",
+      "icon": "card",
+      "readingTime": "4 min"
+    },
+    {
+      "slug": "jogo-responsavel-guia",
+      "title": "Guia de jogo responsável",
+      "excerpt": "Ferramentas de autoexclusão, limites de depósito e onde procurar ajuda quando o jogo deixa de ser diversão.",
+      "icon": "heart",
+      "readingTime": "5 min"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Como são avaliados os cassinos?",
+      "answer": "Avaliamos cada cassino com base em segurança, licença SRIJ, qualidade do suporte ao cliente, velocidade de pagamento e valor real das ofertas promocionais.",
+      "category": "Sobre o Top Cassinos"
+    },
+    {
+      "question": "É necessário pagar para usar este site?",
+      "answer": "Não. O nosso serviço de comparação é 100% gratuito para os utilizadores. Podemos receber comissões dos operadores quando se regista através dos nossos links, sem qualquer custo para si.",
+      "category": "Sobre o Top Cassinos"
+    },
+    {
+      "question": "As ofertas são válidas em Portugal?",
+      "answer": "Sim. Todas as ofertas e cassinos apresentados nesta página estão ativos e disponíveis para utilizadores em Portugal, sujeitos aos termos de cada operador licenciado.",
+      "category": "Ofertas e bónus"
+    },
+    {
+      "question": "O que são requisitos de aposta (wagering)?",
+      "answer": "O requisito de aposta indica quantas vezes precisa de apostar o valor de um bónus antes de poder levantar os ganhos. Por exemplo, um bónus de €100 com wagering 35x exige apostas totais de €3.500 antes do levantamento. Verifique sempre os termos completos no site do operador.",
+      "category": "Ofertas e bónus"
+    },
+    {
+      "question": "Qual é a idade mínima para jogar?",
+      "answer": "A idade mínima legal para jogar em cassinos online em Portugal é 18 anos. Todos os operadores licenciados pelo SRIJ são obrigados a verificar a idade dos jogadores durante o registo. O conteúdo do Top Cassinos destina-se exclusivamente a maiores de 18 anos.",
+      "category": "Segurança e legal"
+    },
+    {
+      "question": "Como posso jogar de forma responsável?",
+      "answer": "Defina limites de tempo e de dinheiro antes de começar, nunca jogue para recuperar perdas e utilize as ferramentas de autoexclusão disponíveis nos operadores. Se sentir que o jogo se tornou um problema, contacte a linha SICAD (1414) ou visite jogoresponsavel.pt.",
+      "category": "Jogo responsável"
+    }
+  ],
+  "blogPosts": [
+    {
+      "slug": "como-escolher-cassino-seguro-portugal",
+      "title": "Como escolher um cassino online seguro em Portugal",
+      "excerpt": "Licença SRIJ, encriptação, reputação e ferramentas de proteção — tudo o que deve verificar antes de se registar num operador.",
+      "category": "Guias",
+      "publishedAt": "2026-07-01",
+      "readingTime": "7 min",
+      "author": "Equipa Top Cassinos",
+      "paragraphs": [
+        "Escolher um cassino online em Portugal não deve ser feito ao acaso. Com dezenas de operadores no mercado, a diferença entre uma plataforma fiável e uma menos recomendável pode ser significativa — especialmente quando o seu dinheiro e dados pessoais estão em jogo.",
+        "O primeiro passo é confirmar que o operador possui uma licença válida emitida pelo Serviço de Regulação e Inspeção de Jogos (SRIJ). Esta licença garante que o cassino cumpre as regras de proteção do jogador definidas pela legislação portuguesa. Pode verificar a licença no site oficial do SRIJ.",
+        "Depois, analise a segurança técnica: o site deve utilizar encriptação SSL (identificável pelo cadeado no navegador), ter políticas de privacidade claras e oferecer ferramentas de jogo responsável como limites de depósito, pausas temporárias e autoexclusão.",
+        "Por fim, considere a reputação do operador — tempos de levantamento, qualidade do apoio ao cliente em português e transparência nos termos dos bónus. No Top Cassinos, avaliamos todos estes fatores para que possa comparar com confiança."
+      ]
+    },
+    {
+      "slug": "mb-way-multibanco-cassinos-portugal",
+      "title": "MB WAY vs Multibanco: qual o melhor método nos cassinos?",
+      "excerpt": "Comparamos velocidade, limites e conveniência dos dois métodos de pagamento mais populares entre jogadores portugueses.",
+      "category": "Pagamentos",
+      "publishedAt": "2026-06-18",
+      "readingTime": "5 min",
+      "author": "Equipa Top Cassinos",
+      "paragraphs": [
+        "Em Portugal, o MB WAY e o Multibanco dominam os depósitos em cassinos online — e por boas razões. Ambos são familiares, seguros e amplamente aceites pelos operadores licenciados pelo SRIJ.",
+        "O MB WAY destaca-se pela velocidade: os depósitos são processados de forma instantânea e muitos cassinos também suportam levantamentos via MB WAY em 0 a 24 horas. É ideal para quem valoriza rapidez e prefere gerir pagamentos pelo telemóvel.",
+        "O Multibanco, através de referências bancárias, continua a ser a opção preferida de quem não utiliza carteiras móveis. Os depósitos são igualmente instantâneos, embora os levantamentos possam demorar 1 a 2 dias úteis, dependendo do operador.",
+        "A nossa recomendação: utilize o método com que se sente mais confortável e confirme sempre os limites mínimos e máximos no site do cassino antes de depositar."
+      ]
+    },
+    {
+      "slug": "guia-bonus-boas-vindas-cassino",
+      "title": "Guia completo: como funcionam os bónus de boas-vindas",
+      "excerpt": "Correspondência, rodadas grátis, wagering e prazos — aprenda a calcular o valor real de uma oferta antes de a aceitar.",
+      "category": "Bónus",
+      "publishedAt": "2026-06-05",
+      "readingTime": "6 min",
+      "author": "Equipa Top Cassinos",
+      "paragraphs": [
+        "Os bónus de boas-vindas são a principal forma como os cassinos online atraem novos jogadores. Mas nem sempre um bónus generoso significa um bom negócio — os termos por trás da oferta são o que realmente importa.",
+        "A correspondência (match) indica a percentagem que o operador adiciona ao seu depósito. Um bónus de 100% até €500 significa que, ao depositar €500, recebe mais €500 em fundos de bónus. As rodadas grátis (free spins) são jogadas atribuídas a slots específicas, com ou sem valor por rodada definido.",
+        "O requisito de aposta (wagering) é o fator mais crítico. Um wagering de 35x num bónus de €100 exige €3.500 em apostas antes de poder levantar. Quanto mais baixo o wagering, melhor a oferta — idealmente abaixo de 35x.",
+        "Verifique também o prazo para cumprir o requisito, quais jogos contribuem (slots geralmente 100%, mesa muitas vezes menos) e se existe um limite máximo de levantamento dos ganhos do bónus. No Top Cassinos, analisamos todos estes detalhes em cada análise."
+      ]
+    },
+    {
+      "slug": "tendencias-cassinos-online-portugal-2026",
+      "title": "5 tendências dos cassinos online em Portugal em 2026",
+      "excerpt": "Pagamentos instantâneos, gamificação, casino ao vivo e mais — o que está a mudar no mercado português este ano.",
+      "category": "Tendências",
+      "publishedAt": "2026-05-22",
+      "readingTime": "5 min",
+      "author": "Equipa Top Cassinos",
+      "paragraphs": [
+        "O mercado de cassinos online em Portugal continua a evoluir rapidamente. Em 2026, identificamos cinco tendências que estão a moldar a experiência dos jogadores portugueses.",
+        "Primeiro, os levantamentos rápidos: operadores que processam pagamentos via MB WAY em menos de 24 horas estão a ganhar preferência. Segundo, a gamificação — missões, torneios e lojas de recompensas tornam a experiência mais envolvente além das slots tradicionais.",
+        "Terceiro, o casino ao vivo continua a crescer, com mesas de roleta e blackjack em português cada vez mais comuns. Quarto, os bónus estão a tornar-se mais transparentes, com operadores a simplificar termos para cumprir exigências regulatórias.",
+        "Por fim, a proteção do jogador reforçada: ferramentas de autoexclusão, limites personalizados e alertas de tempo de sessão estão agora integrados na maioria dos operadores licenciados pelo SRIJ."
+      ]
+    },
+    {
+      "slug": "sinais-cassino-fiavel",
+      "title": "7 sinais de que um cassino online é fiável",
+      "excerpt": "Desde a licença SRIJ até ao apoio ao cliente em português — os indicadores que separam operadores de confiança dos restantes.",
+      "category": "Guias",
+      "publishedAt": "2026-05-08",
+      "readingTime": "6 min",
+      "author": "Equipa Top Cassinos",
+      "paragraphs": [
+        "Com tantas opções disponíveis, como saber se um cassino online merece a sua confiança? Existem sinais claros que indicam um operador sério e regulado.",
+        "1) Licença SRIJ visível e verificável. 2) Encriptação SSL activa em todo o site. 3) Termos e condições claros, especialmente nos bónus. 4) Apoio ao cliente disponível em português, preferencialmente 24/7.",
+        "5) Métodos de pagamento reconhecidos em Portugal (MB WAY, Multibanco, Visa). 6) Ferramentas de jogo responsável facilmente acessíveis. 7) Reputação positiva entre jogadores, com levantamentos processados dentro dos prazos anunciados.",
+        "Se um operador falhar em qualquer um destes pontos, recomendamos que explore alternativas. No Top Cassinos, só listamos cassinos que cumprem estes critérios mínimos."
+      ]
+    }
+  ]
+}

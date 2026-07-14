@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  --color-emerald-brand: #0f8f74;
+  --color-emerald-dark: #066b57;
+  --color-emerald-glow: #12a88a;
+  --color-gold: #d4af37;
+  --color-gold-soft: #e7c96b;
+  --color-ink: #101010;
+  --color-ink-soft: #161616;
+  --color-surface: #1a1a1a;
+  --color-surface-elevated: #222222;
+
+  --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-fraunces), ui-serif, Georgia, serif;
+
+  --shadow-glow: 0 0 40px -12px rgba(15, 143, 116, 0.55);
+  --shadow-gold: 0 8px 30px -10px rgba(212, 175, 55, 0.45);
+}
+
+:root {
+  --background: #101010;
+  --foreground: #ffffff;
+}
+
+* {
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .bg-grid {
+    background-image: linear-gradient(
+        to right,
+        rgba(15, 143, 116, 0.08) 1px,
+        transparent 1px
+      ),
+      linear-gradient(to bottom, rgba(15, 143, 116, 0.08) 1px, transparent 1px);
+    background-size: 44px 44px;
+  }
+  .gold-text {
+    background: linear-gradient(120deg, #d4af37 0%, #f4e3a1 45%, #d4af37 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .emerald-radial {
+    background: radial-gradient(
+      1200px 600px at 50% -10%,
+      rgba(15, 143, 116, 0.18),
+      transparent 60%
+    );
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.shimmer {
+  background-size: 200% 100%;
+  animation: shimmer 6s linear infinite;
+}
+
+::selection {
+  background: rgba(212, 175, 55, 0.35);
+  color: #ffffff;
+}
